@@ -5,3 +5,7 @@ Resources
 * https://realm.io/docs/objc/latest/
 * https://github.com/realm/realm-cocoa
 * https://github.com/bonzoq/RealmMantleTutorial
+
+AFNetworking
+---
+* https://github.com/AFNetworking/AFNetworking/wiki/AFNetworking-3.0-Migration-Guide
