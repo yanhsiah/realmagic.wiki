@@ -16,3 +16,4 @@ Other Resources
 ---
 * https://github.com/SocialObjects-Software/SOMotionDetector
 * https://github.com/BradLarson/GPUImage
+* [mutual include](http://stackoverflow.com/questions/5425465/does-objective-c-allow-circular-dependencies)
